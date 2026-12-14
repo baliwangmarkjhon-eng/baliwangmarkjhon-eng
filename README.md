@@ -4,7 +4,6 @@
   <img src="Picture.jpg" width="200" alt="Mark Jhon Baliwang">
 </p>
 
-### BS Information Technology Student | Aspiring IT Professional
 
 ## 👨‍💻 About Me
 
