@@ -1,5 +1,8 @@
 
 # Hi, I'm Mark Jhon T. Baliwang! 👋
+<p align="center">
+  <img src="./profile.jpg" width="200" alt="Juan Dela Cruz">
+</p>
 
 ### BS Information Technology Student | Aspiring IT Professional
 
